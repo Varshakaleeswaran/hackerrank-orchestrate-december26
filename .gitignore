@@ -1,0 +1,14 @@
+dataset/
+output.csv
+code.zip
+chat_transcript.zip
+agent-trace.zip
+agent-trace/
+code/scored_traces/
+code/evaluation/evaluation.md
+code/evaluation/usage_report.md
+code/evaluation/verdicts.json
+log.txt
+.vscode/
+__pycache__/
+*.py[cod]
