@@ -2,7 +2,7 @@
 
 This repository contains the Python solution and evaluator source for the December 2026 HackerRank Orchestrate campaign allocation challenge.
 
-The agent processes the challenge-provided campaign requests and SQLite evidence, applies each request's `as_of` cutoff and campaign constraints, and writes campaign allocations to `output.csv`. The evaluator checks the generated output against the supplied case data.
+The agent processes the challenge-provided campaign requests and SQLite evidence, applies each request's `as_of` cutoff and campaign constraints, and writes campaign allocations to `output.csv`. For proposed tests, it can price applicable signed placement quotes and estimate report feasibility from sample capacity and delivery/review terms. The evaluator checks the generated output against the supplied case data.
 
 ## Run
 
